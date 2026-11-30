@@ -25,7 +25,7 @@ dependencies = [
 ]
 
 [project.scripts]
-zond = "zond:main"
+ollama-chat = "zond.ollama_chat:main"
 
 [build-system]
 requires = ["uv_build>=0.12.5,<0.13.0"]
